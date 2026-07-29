@@ -18,14 +18,8 @@ Nella tesi ho analizzato i principali algoritmi esatti per l'allineamento a copp
 
 ---
 
-## Struttura del repository
+## Contenuto del repository
 
-```
-.
-├── ALGORITMO_NEEDLEMAN_WUNSCH.ipynb
-├── ALGORITMO_SMITH_WATERMAN.ipynb
-└── tesi_triennale-Giada_Manfredi.pdf
-```
-
-- **ALGORITMO_NEEDLEMAN_WUNSCH.ipynb**: implementazione in Python dell'algoritmo di Needleman–Wunsch.
-- **ALGORITMO_SMITH_WATERMAN.ipynb**: implementazione in Python dell'algoritmo di Smith–Waterman.
+- **ALGORITMO_NEEDLEMAN_WUNSCH.ipynb** - implementazione in Python dell'algoritmo di Needleman–Wunsch
+- **ALGORITMO_SMITH_WATERMAN.ipynb** - implementazione in Python dell'algoritmo di Smith–Waterman
+- tesi_triennale-Giada_Manfredi.pdf
