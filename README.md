@@ -11,13 +11,7 @@
 
 ## Descrizione
 
-Nella tesi ho analizzato i principali algoritmi esatti per l'allineamento a
-
-coppie di sequenze nucleotidiche: **Needleman-Wunsch** (allineamento globale),
-
-**Smith-Waterman** (allineamento locale) e **Viterbi** per pair
-
-HMM (allineamento globale che tiene conto della continuità delle mutazioni).
+Nella tesi ho analizzato i principali algoritmi esatti per l'allineamento a coppie di sequenze nucleotidiche: **Needleman-Wunsch** (allineamento globale), **Smith-Waterman** (allineamento locale) e **Viterbi** per pair HMM (allineamento globale che tiene conto della continuità delle mutazioni).
 
 
 ## Struttura del repository
