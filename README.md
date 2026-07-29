@@ -1,18 +1,22 @@
 # Algoritmi per l'allineamento a coppie di sequenze nucleotidiche
 
-### Tesi di Laurea Triennale — Giada Manfredi
+*Tesi triennale*
 
-**Corso di Laurea in Scienze Matematiche per l'Intelligenza Artificiale**
+**Autore:** Giada Manfredi  
 
-**Sapienza Università di Roma**
+**Corso di laurea:** Scienze matematiche per l'intelligenza artificiale
 
-**A.A. 2025/2026**
+**Università:** Sapienza Università di Roma
 
+**Anno accademico:** 2025/2026
+
+---
 
 ## Descrizione
 
 Nella tesi ho analizzato i principali algoritmi esatti per l'allineamento a coppie di sequenze nucleotidiche: **Needleman-Wunsch** (allineamento globale), **Smith-Waterman** (allineamento locale) e **Viterbi** per pair HMM (allineamento globale che tiene conto della continuità delle mutazioni).
 
+---
 
 ## Struttura del repository
 
@@ -25,5 +29,3 @@ Nella tesi ho analizzato i principali algoritmi esatti per l'allineamento a copp
 
 - **ALGORITMO_NEEDLEMAN_WUNSCH.ipynb**: implementazione in Python dell'algoritmo di Needleman–Wunsch.
 - **ALGORITMO_SMITH_WATERMAN.ipynb**: implementazione in Python dell'algoritmo di Smith–Waterman.
-- **tesi_triennale-Giada_Manfredi.pdf**: testo completo della tesi.
-
